@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy — LOCKIT</title>
+    <meta name="description" content="How LOCKIT handles your data: highly encrypted, on-device keys, and no selling of your information." />
+    <meta name="theme-color" content="#0b1220" />
+    <style>
+      :root { --bg:#0b1220; --panel:#121b2e; --text:#eaf0fb; --muted:#9fb0cc; --accent:#208aef; --border:rgba(159,176,204,.18); }
+      * { box-sizing: border-box; }
+      body {
+        margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+        background:var(--bg); color:var(--text); line-height:1.65;
+      }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 64px; }
+      header { padding: 28px 0; display:flex; align-items:center; justify-content:space-between; }
+      .brand { font-weight:800; letter-spacing:.14em; font-size:20px; }
+      .brand span { color:var(--accent); }
+      a { color: var(--accent); }
+      nav a { color: var(--muted); text-decoration:none; font-size:14px; }
+      h1 { font-size: clamp(26px, 5vw, 38px); margin: 8px 0 6px; letter-spacing:-0.02em; }
+      .updated { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+      h2 { font-size: 19px; margin: 32px 0 8px; }
+      p, li { color: #d6e0f2; }
+      .muted { color: var(--muted); }
+      .banner {
+        background: var(--panel); border:1px solid var(--border); border-radius:12px; padding:16px 18px;
+        color: var(--muted); font-size: 14px; margin: 24px 0 8px;
+      }
+      ul { padding-left: 20px; }
+      footer { border-top:1px solid var(--border); margin-top:40px; padding-top:20px; color:var(--muted); font-size:13px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/" style="text-decoration:none;color:inherit">LOCK<span>IT</span></a>
+        <nav><a href="/">← Home</a></nav>
+      </header>
+
+      <h1>Privacy at LOCKIT</h1>
+      <p class="updated">A plain-English summary of how we handle your information.</p>
+
+      <div class="banner">
+        This is a summary of our privacy practices. Our complete privacy policy is being finalized ahead of
+        launch. If you have any questions in the meantime, contact us at
+        <a href="mailto:admin@lockit.com.au">admin@lockit.com.au</a>.
+      </div>
+
+      <h2>Your content is highly encrypted</h2>
+      <p>
+        The things you save in LOCKIT — memories, journal entries, recipes, letters, and time capsules — are
+        end-to-end encrypted on your device with keys that stay on your device. We store only the encrypted
+        form, so your content is not something we can read.
+      </p>
+
+      <h2>What we handle to run the app</h2>
+      <p>To make LOCKIT work, we process a small amount of operational information:</p>
+      <ul>
+        <li>Your account email, to secure your account and (with your consent) send you service messages.</li>
+        <li>An invited family member's email, only while their invitation is pending — used to send the invite and up to two reminders, then automatically deleted once they respond or the invite expires. We do not build a contact list from the people you invite.</li>
+        <li>Subscription status through our payment provider (Stripe). Card details are entered on Stripe and never reach our servers.</li>
+        <li>Text you choose to send to our optional AI features, used only to generate that one response and not stored.</li>
+        <li>Basic operational logs that exclude your content, keys, and personal identifiers.</li>
+      </ul>
+
+      <h2>Service providers</h2>
+      <p class="muted">
+        We use a small number of vetted providers to run LOCKIT — for hosting, sending email, taking payments,
+        optional AI features, and push notifications — each handling only what its function requires. They are
+        disclosed in our full policy.
+      </p>
+
+      <h2>What we don't do</h2>
+      <ul>
+        <li>We don't sell your personal information.</li>
+        <li>We don't build a marketing database from the people you invite.</li>
+        <li>We don't use your content for advertising — LOCKIT is ad-free.</li>
+      </ul>
+
+      <h2>Your choices</h2>
+      <p>
+        You can export your data and delete your account from within the app at any time, and turn off any
+        notification type. To reach us about privacy, email
+        <a href="mailto:admin@lockit.com.au">admin@lockit.com.au</a>.
+      </p>
+
+      <footer>
+        &copy; <span id="year"></span> [[Company Legal Name Pty Ltd]] · ABN [[your ABN]]
+      </footer>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
